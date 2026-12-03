@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Security
+
+- Updated the development lint tools to use patched versions of `minimatch`
+  and `cross-spawn`. The temporary `minimatch` override is no longer needed.
+- Updated the desktop dependencies `cookie` and `url` for security fixes and
+  replaced the yanked version of `pin-project-lite`.
+
 ## 0.2.2 - 2026-11-02
 
 ### Changed
