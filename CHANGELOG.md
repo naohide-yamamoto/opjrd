@@ -25,10 +25,14 @@
   override to address a denial-of-service advisory in the lint toolchain.
   Runtime dependencies and the security audit policy are unchanged.
 
-Experiment configuration, trial timing, scoring, and output schemas are
-unchanged.
-
 ## 0.2.1 - 2026-10-26
+
+### Changed
+
+- Hardened CI with commit-pinned GitHub actions, read-only permissions, and
+  separate Apple Silicon and Intel Mac build checks.
+- Updated dependency and release guidance. Experiment configuration, trial
+  timing, scoring, and output schemas are unchanged.
 
 ### Security
 
@@ -39,13 +43,6 @@ unchanged.
 - Added automated npm and macOS-scoped Rust dependency audits. The unresolved
   `glib` advisory remains documented for the unsupported Linux desktop path;
   it does not affect the packaged macOS app or browser/JATOS builds.
-
-### Changed
-
-- Hardened CI with commit-pinned GitHub actions, read-only permissions, and
-  separate Apple Silicon and Intel Mac build checks.
-- Updated dependency and release guidance. Experiment configuration, trial
-  timing, scoring, and output schemas are unchanged.
 
 ## 0.2.0 - 2026-07-07
 
