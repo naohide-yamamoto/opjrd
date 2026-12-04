@@ -9,9 +9,9 @@ asset provenance.
 | --- | --- | --- |
 | `@jspsych/plugin-html-button-response` | `2.1.0` | MIT |
 | `@jspsych/plugin-html-keyboard-response` | `2.1.0` | MIT |
-| `@tauri-apps/api` | `2.11.0` | Apache-2.0 OR MIT |
-| `@tauri-apps/plugin-dialog` | `2.7.2` | MIT OR Apache-2.0 |
-| `@tauri-apps/plugin-fs` | `2.5.2` | MIT OR Apache-2.0 |
+| `@tauri-apps/api` | `2.13.0` | Apache-2.0 OR MIT |
+| `@tauri-apps/plugin-dialog` | `2.9.0` | MIT OR Apache-2.0 |
+| `@tauri-apps/plugin-fs` | `2.8.0` | MIT OR Apache-2.0 |
 | `jspsych` | `8.2.3` | MIT |
 
 ## Direct JavaScript Development Dependencies
@@ -19,7 +19,7 @@ asset provenance.
 | Package | Version | Licence |
 | --- | --- | --- |
 | `@eslint/js` | `10.0.1` | MIT |
-| `@tauri-apps/cli` | `2.11.4` | Apache-2.0 OR MIT |
+| `@tauri-apps/cli` | `2.13.0` | Apache-2.0 OR MIT |
 | `@types/node` | `26.6.6` | MIT |
 | `eslint` | `10.16.0` | MIT |
 | `typescript` | `5.9.3` | Apache-2.0 |
@@ -42,10 +42,10 @@ JATOS, or macOS app runtime.
 | Package | Version Requirement | Licence | Role |
 | --- | --- | --- | --- |
 | `base64` | `=0.23.1` | MIT OR Apache-2.0 | Encoding helper used by the Tauri shell |
-| `tauri` | `=2.11.1` | Apache-2.0 OR MIT | Desktop application shell |
-| `tauri-build` | `=2.6.1` | Apache-2.0 OR MIT | Tauri build helper |
-| `tauri-plugin-dialog` | `=2.7.2` | Apache-2.0 OR MIT | Native file and folder dialogs |
-| `tauri-plugin-fs` | `=2.5.2` | Apache-2.0 OR MIT | Local filesystem access for Tauri workflows |
+| `tauri` | `=2.13.0` | Apache-2.0 OR MIT | Desktop application shell |
+| `tauri-build` | `=2.8.0` | Apache-2.0 OR MIT | Tauri build helper |
+| `tauri-plugin-dialog` | `=2.9.0` | Apache-2.0 OR MIT | Native file and folder dialogs |
+| `tauri-plugin-fs` | `=2.8.0` | Apache-2.0 OR MIT | Local filesystem access for Tauri workflows |
 
 The JavaScript transitive dependency graph is locked in `package-lock.json`.
 The Rust transitive dependency graph is locked in `src-tauri/Cargo.lock`.

@@ -44,13 +44,12 @@ For macOS desktop release candidates, install the audit tool listed in
 then audit the Rust lockfile and build the universal app:
 
 ```sh
-npm run audit:rust:mac
+npm run audit:rust
 npm run tauri:build:mac
 ```
 
-Review audit output, including unmaintained-crate notices and the documented
-Linux-only `glib` exception. Do not treat a passing macOS audit as approval for
-other desktop targets or suppress new findings without a specific assessment.
+Review audit output, including unmaintained-crate notices. A passing audit
+does not establish support for additional desktop platforms.
 
 For a distributable macOS package, follow `docs/desktop-packaging.md` for DMG
 creation, signing, notarisation, stapling, checksum generation, and Gatekeeper

@@ -23,11 +23,11 @@ mobile workflows are outside the validated scope. See
 
 ## Known Dependency Limitation
 
-The Rust lockfile includes a known `glib` advisory in the unsupported Linux
-desktop dependency path. It does not affect OPJRD's packaged macOS app or its
-browser/JATOS builds. The dependency constraints, platform scope, and required
-follow-up are documented in
-[Dependency Versions and Provenance](docs/dependencies.md#known-dependency-limitation).
+The published `0.2.2` Rust lockfile includes `glib 0.18.5`, affected by
+[RUSTSEC-2024-0429](https://rustsec.org/advisories/RUSTSEC-2024-0429.html),
+in the unsupported Linux desktop dependency path. It does not affect the
+packaged macOS app or browser/JATOS builds. The updated development lockfile
+uses a patched version; see the [changelog](CHANGELOG.md).
 
 ## Reporting a Vulnerability
 
