@@ -21,22 +21,21 @@ asset provenance.
 | `@eslint/js` | `10.0.1` | MIT |
 | `@tauri-apps/cli` | `2.11.4` | Apache-2.0 OR MIT |
 | `@types/node` | `26.6.6` | MIT |
-| `eslint` | `10.13.0` | MIT |
+| `eslint` | `10.16.0` | MIT |
 | `typescript` | `5.9.3` | Apache-2.0 |
-| `typescript-eslint` | `8.72.1` | MIT |
+| `typescript-eslint` | `8.74.0` | MIT |
 | `vite` | `8.1.6` | MIT |
 | `vitest` | `4.1.12` | MIT |
 
-## Overridden Development Dependency
+## Transitive Lint Dependencies
 
-The lint toolchain uses a temporary `minimatch` override for a security fix.
-These packages are development-only and are not bundled in OPJRD's browser,
+These packages are used for linting and are not bundled in OPJRD's browser,
 JATOS, or macOS app runtime.
 
 | Package | Locked Version | Licence |
 | --- | --- | --- |
-| `minimatch` | `11.0.1` | BlueOak-1.0.0 |
-| `@isaacs/nonrecursive-glob-match` | `1.0.3` | BlueOak-1.0.0 |
+| `minimatch` | `11.0.10` | BlueOak-1.0.0 |
+| `@isaacs/nonrecursive-glob-match` | `1.1.0` | BlueOak-1.0.0 |
 
 ## Direct Rust and Tauri Dependencies
 
