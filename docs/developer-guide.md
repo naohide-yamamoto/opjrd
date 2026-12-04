@@ -193,7 +193,7 @@ Before a public release candidate:
 - run `npm run build`
 - run `npm run lint`
 - run `npm run privacy:scan` if lint was not run
-- run `npm run audit:npm` and `npm run audit:rust:mac`, following the
+- run `npm run audit:npm` and `npm run audit:rust`, following the
   [dependency audit policy](dependencies.md#automated-dependency-checks)
 - smoke-test supported browser, Tauri, and JATOS workflows
 - build the universal macOS app

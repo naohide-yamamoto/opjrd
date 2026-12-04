@@ -21,20 +21,20 @@
     "lint": "eslint . && npm run privacy:scan",
     "privacy:scan": "node scripts/privacy-scan.mjs",
     "audit:npm": "npm audit --package-lock-only --ignore-scripts",
-    "audit:rust:mac": "node scripts/audit-rust-macos.mjs",
+    "audit:rust": "cargo audit --file src-tauri/Cargo.lock --deny unsound --deny yanked",
     "release:checksum:mac-dmg": "node scripts/write-dmg-checksums.mjs"
   },
   "dependencies": {
     "@jspsych/plugin-html-button-response": "2.1.0",
     "@jspsych/plugin-html-keyboard-response": "2.1.0",
-    "@tauri-apps/api": "2.11.0",
-    "@tauri-apps/plugin-dialog": "2.7.2",
-    "@tauri-apps/plugin-fs": "2.5.2",
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-dialog": "2.9.0",
+    "@tauri-apps/plugin-fs": "2.8.0",
     "jspsych": "8.2.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tauri-apps/cli": "2.11.4",
+    "@tauri-apps/cli": "2.13.0",
     "@types/node": "26.6.6",
     "eslint": "10.16.0",
     "typescript": "5.9.3",

@@ -71,8 +71,8 @@ jobs:
       - name: Install cargo-audit
         run: cargo install cargo-audit --version 0.22.2 --locked
 
-      - name: Audit Rust Dependencies for the macOS Release
-        run: npm run audit:rust:mac
+      - name: Audit the Full Rust Lockfile
+        run: npm run audit:rust
 
   macos-rust:
     runs-on: macos-15

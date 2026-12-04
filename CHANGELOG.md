@@ -2,12 +2,20 @@
 
 ## Unreleased
 
+### Changed
+
+- Building the desktop app now requires Rust 1.94 or later.
+
 ### Security
 
 - Updated the development lint tools to use patched versions of `minimatch`
   and `cross-spawn`. The temporary `minimatch` override is no longer needed.
 - Updated the desktop dependencies `cookie` and `url` for security fixes and
   replaced the yanked version of `pin-project-lite`.
+- Updated Tauri and its file-dialog and filesystem plugins. The desktop
+  lockfile now uses a patched version of `glib` on the Linux dependency path.
+  The full Rust lockfile is audited without exceptions. Platform support is
+  unchanged.
 
 ## 0.2.2 - 2026-11-02
 
