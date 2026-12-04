@@ -7,7 +7,7 @@ license = "MIT"
 repository = "https://github.com/naohide-yamamoto/opjrd"
 default-run = "opjrd"
 edition = "2021"
-rust-version = "1.92"
+rust-version = "1.94"
 
 [lib]
 name = "opjrd_lib"

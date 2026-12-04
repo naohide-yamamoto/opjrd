@@ -9,7 +9,7 @@ Dependencies should be upgraded deliberately, with geometry, timing, output,
 browser, and Tauri checks run before release.
 
 The development and CI Node.js baseline is `26.13.0` LTS, recorded in `.nvmrc`.
-The desktop shell requires Rust 1.92 or later; CI uses Rust 1.95.0.
+The desktop shell requires Rust 1.94 or later; CI uses Rust 1.95.0.
 
 ## JavaScript Runtime Dependencies
 
