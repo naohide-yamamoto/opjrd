@@ -6,6 +6,11 @@
 
 - Building the desktop app now requires Rust 1.94 or later.
 
+### Fixed
+
+- Desktop sessions now record `tauri` instead of `browser` in the JSON
+  `runtime.runtime_environment` field.
+
 ### Security
 
 - Updated the development lint tools to use patched versions of `minimatch`

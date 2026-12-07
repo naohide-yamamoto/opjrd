@@ -1,3 +1,4 @@
+import { isTauri } from "@tauri-apps/api/core";
 import type {
   ExperimentConfig,
   ParticipantMetadataProvider,
@@ -51,12 +52,6 @@ export interface SessionEnvelope {
   rows: Record<string, unknown>[];
 }
 
-declare global {
-  interface Window {
-    __TAURI__?: unknown;
-  }
-}
-
 interface UserAgentBrandVersion {
   brand: string;
   version: string;
@@ -94,10 +89,7 @@ export function detectRuntimeEnvironment(): RuntimeMetadata["runtime_environment
   if (isJatosRuntimeAvailable()) {
     return "jatos";
   }
-  if (typeof window !== "undefined" && window.__TAURI__) {
-    return "tauri";
-  }
-  return "browser";
+  return isTauri() ? "tauri" : "browser";
 }
 
 function safeNavigator(): RuntimeNavigatorLike | undefined {

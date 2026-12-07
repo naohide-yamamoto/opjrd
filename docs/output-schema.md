@@ -28,7 +28,8 @@ machine path.
 
 `runtime` contains the core-owned runtime metadata:
 
-- `runtime_environment`
+- `runtime_environment`: `tauri` for the desktop app, `jatos` for studies run
+  through JATOS, or `browser` for ordinary browser sessions.
 - `operating_system_name`
 - `operating_system_version`
 - `operating_system_version_source`
@@ -46,6 +47,10 @@ machine path.
 - `user_agent_data_platform_version`
 - `user_agent_data_mobile`
 - `browser_language`
+
+Earlier desktop builds could report `browser` here. In those files, a
+`config_path` beginning with `tauri-local:` identifies a session launched
+from a local config in the desktop app.
 
 `platform` is the raw browser-reported `navigator.platform` value. It is kept
 for auditability, but it should not be interpreted as CPU architecture. For

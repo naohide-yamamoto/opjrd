@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { normaliseExperimentConfig as normaliseStrictExperimentConfig } from "../src/core/config";
 import { buildSharedTrialData } from "../src/core/timing";
 import type { TrialGeometry } from "../src/core/types";
@@ -174,6 +174,32 @@ describe("participant metadata collection", () => {
       },
     ]);
   });
+});
+
+describe("session runtime environment", () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it.each([
+    { desktop: false, jatos: false, expected: "browser" },
+    { desktop: true, jatos: false, expected: "tauri" },
+    { desktop: false, jatos: true, expected: "jatos" },
+    { desktop: true, jatos: true, expected: "jatos" },
+  ])(
+    "records $expected with desktop=$desktop and jatos=$jatos",
+    async ({ desktop, jatos, expected }) => {
+      vi.stubGlobal("window", globalThis);
+      // Tauri sets this flag even when its optional global API is disabled.
+      if (desktop) vi.stubGlobal("isTauri", true);
+      if (jatos) vi.stubGlobal("jatos", {});
+
+      const session = await buildSessionEnvelope(
+        normaliseExperimentConfig(), "config.json", "hash", []
+      );
+      expect(session.runtime.runtime_environment).toBe(expected);
+    }
+  );
 });
 
 describe("session envelope and CSV output", () => {
