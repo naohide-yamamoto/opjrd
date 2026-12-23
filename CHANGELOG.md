@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.2.3 - 2026-12-23
+
 ### Changed
 
 - Building the desktop app now requires Rust 1.94 or later.

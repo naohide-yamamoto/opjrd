@@ -1,6 +1,6 @@
 {
   "name": "opjrd",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Software for testing spatial memory using object placement and judgement of relative direction tasks.",
   "type": "module",
   "private": false,

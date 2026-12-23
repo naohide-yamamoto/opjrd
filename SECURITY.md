@@ -6,8 +6,8 @@ Security fixes are considered for the latest public release of OPJRD.
 
 | Version | Supported |
 | --- | --- |
-| 0.2.2 | Yes |
-| 0.2.1 and earlier | No |
+| 0.2.3 | Yes |
+| 0.2.2 and earlier | No |
 
 The latest public release's support scope is:
 
@@ -20,14 +20,6 @@ The latest public release's support scope is:
 Windows and Linux packaged apps, unvalidated Linux browser environments, and
 mobile workflows are outside the validated scope. See
 [Platform Support](docs/platform-support.md) for details.
-
-## Known Dependency Limitation
-
-The published `0.2.2` Rust lockfile includes `glib 0.18.5`, affected by
-[RUSTSEC-2024-0429](https://rustsec.org/advisories/RUSTSEC-2024-0429.html),
-in the unsupported Linux desktop dependency path. It does not affect the
-packaged macOS app or browser/JATOS builds. The updated development lockfile
-uses a patched version; see the [changelog](CHANGELOG.md).
 
 ## Reporting a Vulnerability
 
