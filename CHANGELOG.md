@@ -13,6 +13,10 @@
 
 ### Security
 
+- Updated Vite to 8.4.4 to fix a remote code execution vulnerability in
+  network-exposed development servers (CVE-2026-140097).
+- Updated the desktop app's `serde_json` dependency to 1.0.157 to address
+  three JSON parsing and validation vulnerabilities.
 - Updated the development lint tools to use patched versions of `minimatch`
   and `cross-spawn`. The temporary `minimatch` override is no longer needed.
 - Updated the desktop dependencies `cookie` and `url` for security fixes and
