@@ -34,8 +34,9 @@ JATOS, or macOS app runtime.
 
 | Package | Locked Version | Licence |
 | --- | --- | --- |
-| `minimatch` | `11.0.10` | BlueOak-1.0.0 |
-| `@isaacs/nonrecursive-glob-match` | `1.1.0` | BlueOak-1.0.0 |
+| `minimatch` | `11.0.31` | BlueOak-1.0.0 |
+| `@isaacs/nonrecursive-glob-match` | `1.1.14` | BlueOak-1.0.0 |
+| `brace-expansion` | `5.1.6` | MIT |
 
 ## Direct Rust and Tauri Dependencies
 

@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+### Changed
+
+- Replaced the yanked `field-offset` 0.3.6 with 0.3.8 in the Linux desktop
+  dependency graph. Platform support is unchanged.
+
+### Security
+
+- Updated `minimatch` to 11.0.31 and `@isaacs/nonrecursive-glob-match` to
+  1.1.14 to address security advisories in the development lint tools.
+
 ## 0.2.3 - 2026-12-23
 
 ### Changed
